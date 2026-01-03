@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: rn-lab-tech-platform
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npx serve -s build -l $PORT
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REACT_APP_DEVELOPER_EMAIL
+        value: juniornsambe@yahoo.com
+      - key: REACT_APP_DEVELOPER_PASSWORD
+        value: blessings19831983/
